@@ -1,4 +1,4 @@
-import { View, Text, TextInput, TouchableOpacity, StyleSheet,Button} from "react-native";
+import { View, Text, TextInput, TouchableOpacity, StyleSheet, Button } from "react-native";
 import AsyncStorage from '@react-native-async-storage/async-storage'
 import { useEffect, useState } from "react";
 
@@ -35,11 +35,11 @@ export default function Home() {
             <TextInput style={myStyles.input} value={text} onChangeText={setText} />
 
             <TouchableOpacity onPress={saveFruit}>
-                <Text style={TextStyle.Text2}>  บันทึก  </Text>
+                <Text style={TextStyle.Text2}>          บันทึก          </Text>
             </TouchableOpacity>
 
             <TouchableOpacity onPress={removeFruit}>
-                 <Text style={TextStyle.Text1}>  ลบ  </Text>
+                <Text style={TextStyle.Text1}>            ลบ            </Text>
             </TouchableOpacity>
         </View>
 
@@ -52,52 +52,49 @@ const myStyles = StyleSheet.create({
         flex: 1,
         justifyContent: "center",
         alignItems: "center",
-        backgroundColor: "lightblue",
-
-
+        backgroundColor: "#333333",
     },
     input: {
         borderRadius: 10,
         borderWidth: 1.5,
         width: "80%",
-        backgroundColor:"#fff",
-
+        backgroundColor: "#F5F5F5",
+        marginBottom:10
     },
-    Sty:{
-        backgroundColor:"#fff",
-        width:1
+    Sty: {
+        backgroundColor: "#F5F5F5",
+        width: 1
     },
-
-    })
+})
 const TextStyle = StyleSheet.create({
     Text1: {
         fontSize: 17,
-        backgroundColor:"#FFCDD2",
-        borderRadius:10,
-        borderWidth:2,
-        margin:3
-
-        
+        paddingVertical: 5,
+        paddingHorizontal: 50,
+        backgroundColor: "#FFCDD2",
+        borderRadius: 10,
+        borderWidth: 2,
+        margin: 2,
+        alignItems: 'center',
+        marginVertical: 8,
     },
-        Text2: {
+    Text2: {
         fontSize: 17,
-        backgroundColor:"#C8E6C9",
-        borderRadius:10,
-        borderWidth:2,
-        margin:3
-        
+        backgroundColor: "#C8E6C9",
+        borderRadius: 10,
+        borderWidth: 2,
+        margin: 2,
+        paddingHorizontal: 60,
+        paddingVertical: 5,
 
-        
     },
 
-        Text: {
+    Text: {
         fontSize: 17,
-        backgroundColor:"#fff",
-        borderRadius:10,
-        borderWidth:2,
-        margin:3
-
-        
+        backgroundColor: "#fff",
+        borderRadius: 10,
+        borderWidth: 2,
+        margin: 3,
     }
 
 })
